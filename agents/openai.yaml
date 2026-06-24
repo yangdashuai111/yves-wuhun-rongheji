@@ -1,0 +1,6 @@
+interface:
+  display_name: "Yves 武魂融合技"
+  short_description: "任务前判断是否适合组合本地技能完成"
+  default_prompt: "使用 $yves-wuhun-rongheji 判断这个任务是否应该由本地 skills 组合完成。"
+policy:
+  allow_implicit_invocation: true
